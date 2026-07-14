@@ -1,0 +1,3 @@
+[submodule "batch_add"]
+	path = batch_add
+	url = git@github.com:romannjoroge/batch_add.git
